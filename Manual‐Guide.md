@@ -68,59 +68,17 @@ adalah tentang memastikan pemanfaatan sumber daya secara efisien, efektif, human
 pengendalian yang ketat, dan sistem informasi manajemen rumah sakit adalah sebuah sarana yang dapat 
 mendukung manajemen untuk mencapai atau menjaga hal tersebut.
 
-Sejak awal dekade 2010, SIMRS mendapat perhatian yang besar oleh masyarakat manajemen dan kesehatan di 
-Indonesia karena adanya himbauan dan urgensi untuk penerapan dan pemanfaatan sistem informasi untuk 
-mendukung operasionalisasi rumah sakit, dan turut tertuang sebagai amanah dalam Undang-undang Rumah 
-Sakit. Hingga saat tulisan ini ditulis, penulis telah cukup banyak menyaksikan ragam bentuk, dan cara 
-kerja masing-masing SIMRS yang pernah pengembang amati. Ada diantaranya yang dikembangkan oleh 
-pemerintah, dan ada pula yang dikembangkan oleh pihak swasta. Penulis tidak hanya mengamati tampilan dan 
-cara kerja masing-masing namun juga melakukan pengamatan lapangan pada beberapa rumah sakit yang telah 
-menggunakan. Dari pengamatan tersebut penulis mendapati bahwa meski software yang dianggap canggih, 
-disertai dengan infrastruktur server yang mahal, tidak serta merta membuat manajemen informasi rumah 
-sakit dapat bekerja sebaik yang diharapkan oleh end-user.
-
-Demi ringkasnya tulisan ini penulis tidak menyebutkan satu per satu apa saja ragam masalah tersebut, 
-namun secara singkat adalah kurangnya kemampuan software manajemen rumah sakit yang ada untuk 
-meminimalkan beban kerja end-user karena kurangnya kemampuan integrasi lintas instalasi. Hal inilah yang 
-menjadi isu strategis sekaligus menjadi pusat perhatian bagi penulis untuk mengembangkan software 
-manajemen rumah sakit yang memiliki kemampuan automasi lintas instalasi yang pada akhirnya akan 
-meminimalisir beban kerja end-user dan human error.
-
-Software yang penulis kembangkan ini dipersembahkan secara Open Source bagi seluruh masyarakat manajemen 
-kesehatan di Indonesia, sekaligus sebagai bakti penulis bagi dunia pendidikan khususnya bidang ilmu
-manajemen informasi rumah sakit.
-
-Semoga bermanfaat. Bismillah.
-
 ## 1.3. Tentang Penulis
-Penulis bernama Riky Perdana, digelari S.E., M.M. setelah lulus dari Universitas Riau dalam jenjang 
-Strata 1 dan Strata 2 di bidang ilmu Manajemen. Kini aktif sebagai dosen Program Studi Manajemen di 
-Fakultas Ekonomi Universitas Muhammadiyah Riau. Saat tulisan ini ditulis, penulis sedang menempuh 
-pendidikan lanjutan di program Doktoral bidang Ilmu Manajemen di Universitas Padjadjaran, Bandung. 
-Penulis yang mulai mengajar sejak akhir 2018 secara aktif belajar dan mengajar di bidang Manajemen 
-Operasi, dan sektor yang menjadi minat akademik penulis adalah industri pelayanan kesehatan. Sebelum 
-mengajar, penulis telah sempat menjadi konsultan sistem informasi untuk organisasi pemerintah dan swasta. 
-Meski penulis tidak memiliki latar belakang akademik bidang ilmu komputer, penulis memiliki minat yang 
-hampir tanpa batas terhadap teknologi informasi. Pemrograman hanyalah media ekspresi penulis untuk 
-memberikan solusi terhadap masalah yang selama ini diamati.
-
-Sebagaimana yang terlihat, penulis tidak menonjol dalam bidang prestasi, melainkan hanya sebuah niatan
-untuk memberi manfaat melalui karya berupa Sistem Informasi Rumah sakit yang dikembangkan sendirian.
-Penulis tidak mengharapkan imbalan dari karya yang dipublikasikan secara Open Source ini melainkan doa
-agar senantiasa sehat dan khusnul khotimah.
+Penulis bernama A-Zamroni
 
 Wassalam.
 
 ## 1.4. Lisensi
-Aplikasi SIMRS.dev ini dirancang terbuka untuk umum. Boleh digunakan secara bebas untuk tujuan edukasi perguruan tinggi.
+Aplikasi SIMRSBERES ini dirancang terbuka untuk umum. Boleh digunakan secara bebas untuk tujuan edukasi perguruan tinggi.
 Harus mendapatkan izin hak guna komersil/produksi bagi Rumah Sakit yang ingin menggunakan.
 Pengurusan izin hak guna dapat direquest ke Prog. Studi Manajemen, FEB, Universitas Muhammadiyah Riau.
 Kampus Utama. Jalan Tuanku Tambusai, Kota Pekanbaru, Provinsi Riau. Surel: umri@umri.ac.id.
 Aplikasi ini telah dilindungi Hak Cipta yang terdaftar di Kemenkumham sejak Feb 2019.
-
-Setiap clone dari aplikasi ini tercatat pada server pengelola, harap bekerjasama.
-Kode unik registrasi hak cipta: EC00201930994.
-Lampiran [Hak Cipta](https://drive.google.com/file/d/1WvzHdWEZrsszxUD1txK-30fEtaVax8g0/view?usp=sharing)
 
 ## 1.5. Disclaimer
 Penulis / Pengembang tidak bertanggungjawab atas beberapa hal berikut:
@@ -230,15 +188,13 @@ Keterangan: Glitch adalah platform online terbuka yang mendukung seluruh develop
 MONGO="isikan dengan connection string, dan ganti <username> dan <password>"
 dbname="nama databasenya"
 ```
-Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database lokal Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/A-Zamroni/simrs/wiki/RedisDB).
+Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database lokal Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRSBERES dengan RedisDB](https://github.com/A-Zamroni/simrs/wiki/RedisDB).
 
 ### 2.3.4. Bagian Manajemen
 ![admin-admin](https://user-images.githubusercontent.com/11875540/101150394-c6797980-3652-11eb-95c8-c476d56ebbb2.png)
 Tahapan import data master awal:
 1. Login dengan username 'admin' password 'admin'
 2. Segera buat akun admin baru dan non-aktifkan akun admin bawaan
-3. Unduh dan ganti isi [Daftar tarif tindakan](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing), simpan sebagai .csv dan unggah melalui tombol Import
-4. Selamat mengikuti video tutorial pada playlist youtube berikut ini [Playlist Tutorial Pemakaian SIMRS.dev Open Source](https://www.youtube.com/playlist?list=PL4oE8OvUySlyxLt2G6zROOCvrjeeXxNMR)
 
 ## 2.4. Cara Menjalankan
 ### 2.4.1. Versi Development
@@ -306,7 +262,7 @@ Catatan: Untuk menonaktifkan user, pada form update user ganti status menjadi 'N
 
 ___
 ### 3.1.2. Referensi
-Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan tarif tindakan, laboratorium, dan radiologi ke dalam sistem dengan menggunakan file .csv seperti pada file [contoh](https://drive.google.com/open?id=1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ). Silahkan hapus seluruh baris kecuali header pertama dan ganti isinya sesuai dengan tarif pada faskes Anda. Setelah import berhasil, silahkan refresh browser.
+Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan tarif tindakan, laboratorium, dan radiologi ke dalam sistem dengan menggunakan file .csv seperti pada file. Silahkan hapus seluruh baris kecuali header pertama dan ganti isinya sesuai dengan tarif pada faskes Anda. Setelah import berhasil, silahkan refresh browser.
 
 ![manajemen-tarif](https://user-images.githubusercontent.com/11875540/100593475-0971df00-332b-11eb-83b6-4e1ed9f3afb8.png)
 Tahapan memperbaharui item tarif:
@@ -665,7 +621,7 @@ Keterangan: Seorang user dapat memperbaharui identitas dan kredensialnya masing-
 [Kembali ke atas](https://github.com/A-Zamroni/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 # 4. Pertanyaan & Solusi
-Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRS.dev di Rumah Sakit.
+Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRSBERES di Rumah Sakit.
 Mohon baca secara utuh untuk pemahaman menyeluruh tentang cara kerja sistem ini.
 
 ## 4.1. Tentang Pendaftaran
@@ -834,16 +790,7 @@ A: Berarti sistem ini tidak cocok untuk rumah sakit Anda, karena sistem ini dira
 ***
 
 ## 4.8. Tentang Lisensi
-Q: Kenapa muncul garis coret pada semua teks di keluaran pdf?
 
-A: Software ini dirancang Open Source untuk tujuan materi pendidikan di perguruan tinggi, sementara untuk Rumah Sakit yang ingin menggunakannya untuk tujuan komersil maka diharapkan untuk mengambil edisi [Enterprise](https://github.com/A-Zamroni/simrs/wiki/Enterprise-edition).
-***
-Q: Saya mahasiswa yang sedang penelitian tentang sistem informasi rumah sakit. Bolehkah saya mengutip dari source code ini?
-
-A: Boleh. Tim developer yang terdiri dari beberapa orang dosen memang mengharapkan software ini dapat menjadi bahan pembelajaran bagi mahasiswa/i yang ingin belajar. Semoga bermanfaat untuk kalian ya.
-***
-
-Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
 
 [Kembali ke atas](https://github.com/A-Zamroni/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
@@ -968,7 +915,7 @@ Menu gizi hanya bisa diakses oleh petugas instalasi gizi
 [Kembali ke atas](https://github.com/A-Zamroni/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 5.2. Struktur Data
-Ini adalah contoh dokumen/objek dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
+Ini adalah contoh dokumen/objek dari setiap collection yang digunakan dalam aplikasi SIMRSBERES ini:
 
 ### 5.2.1. Patients
 ```
@@ -979,7 +926,7 @@ Ini adalah contoh dokumen/objek dari setiap collection yang digunakan dalam apli
     no_mr: 123456 // murni angka
     no_antrian: 'A1', // sesuai yang tertera pada tiket antrian
     alias: 1, // lihat referensi pada file selects.js
-    nama_lengkap: 'Riky Perdana', // sesuai KTP
+    nama_lengkap: 'A-Zamroni', // sesuai KTP
     ktp: 1471071611890001, // sesuai KTP
     bpjs: 123456789987651, // sesuai kartu BPJS Kesehatan
     tanggal_lahir: 627152400000, // format timestamp
@@ -1282,11 +1229,11 @@ Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai 
 5. Masukkan contoh data baru dengan perintah `rpush contoh satu`
 6. Pastikan data sudah masuk dengan perintah `lrange contoh 0 -1`
 
-### 5.5.2. Menjalankan SIMRS.dev dengan RedisDB:
+### 5.5.2. Menjalankan SIMRSBERES dengan RedisDB:
 1. Buka terminal / commandprompt pada folder project dan perintahkan `node redisServer.js`
 
-### 5.5.3. Komentar tentang SIMRS.dev + RedisDB:
-RedisDB adalah jenis database yang relatif baru dan sama sekali berbeda dengan SQL bahkan MongoDB, walau demikian ia tetap termasuk dalam golongan No-SQL. RedisDB menjadikan RAM sebagai penyimpanan utama database sehingga lebih cepat karena lebih dekat dengan prosesor, dan untuk persistensi data RedisDB melakukan backup setiap 2 detik ke harddisk. Dalam kasus SIMRS.dev ini developer telah menguji bahwa RedisDB dapat berjalan dengan baik untuk mendukung operasionalisasi data pasien, barang, dan lainnya.
+### 5.5.3. Komentar tentang SIMRSBERES + RedisDB:
+RedisDB adalah jenis database yang relatif baru dan sama sekali berbeda dengan SQL bahkan MongoDB, walau demikian ia tetap termasuk dalam golongan No-SQL. RedisDB menjadikan RAM sebagai penyimpanan utama database sehingga lebih cepat karena lebih dekat dengan prosesor, dan untuk persistensi data RedisDB melakukan backup setiap 2 detik ke harddisk. Dalam kasus SIMRSBERES ini developer telah menguji bahwa RedisDB dapat berjalan dengan baik untuk mendukung operasionalisasi data pasien, barang, dan lainnya.
 
 [Kembali ke atas](https://github.com/A-Zamroni/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
@@ -1294,20 +1241,20 @@ ___
 ## 5.6. Integrasi BPJS
 ![vclaim](https://user-images.githubusercontent.com/11875540/101150783-4c95c000-3653-11eb-900d-1459ca79db63.png)
 
-[SIMRS.dev BPJS Bridge](https://github.com/A-Zamroni/wsbpjs) adalah aplikasi pendukung SIMRS.dev yang khusus untuk tujuan bridging ke server BPJS. Sengaja dibuat terpisah agar perubahan pada satu aplikasi tidak mengubah yang lain. Sebelum menggunakan atau mengubah kode pada aplikasi ini, harap pahami terlebih dahulu cara kerja aplikasi SIMRS.dev
+[SIMRSBERES BPJS Bridge](https://github.com/A-Zamroni/wsbpjs) adalah aplikasi pendukung SIMRSBERES yang khusus untuk tujuan bridging ke server BPJS. Sengaja dibuat terpisah agar perubahan pada satu aplikasi tidak mengubah yang lain. Sebelum menggunakan atau mengubah kode pada aplikasi ini, harap pahami terlebih dahulu cara kerja aplikasi SIMRSBERES
 
 ![wsbpjs](https://user-images.githubusercontent.com/11875540/101150692-2e2fc480-3653-11eb-8275-1d1211807712.png)
-Keterangan: Gambar diatas menunjukkan tampilan aplikasi bridging manual yang dapat mengkomunikasikan data antara SIMRS.dev ini dengan Web Service dari BPJS Kesehatan seperti VClaim, FKRTL Online, dan lainnya. Khusus untuk update data pasien rawat inap sudah otomatis oleh sistem, tidak perlu manual
+Keterangan: Gambar diatas menunjukkan tampilan aplikasi bridging manual yang dapat mengkomunikasikan data antara SIMRSBERES ini dengan Web Service dari BPJS Kesehatan seperti VClaim, FKRTL Online, dan lainnya. Khusus untuk update data pasien rawat inap sudah otomatis oleh sistem, tidak perlu manual
 
 ### 5.6.1. Ragam Bridging
 - Antrian online FKRTL (`fkrtl.js`, `tindakan.js`, `kodepoli.js`)
 - Rawat Inap Terintegrasi (`kamar.js`, `public/app.js`)
 
-Aplikasi ini tidak berkomunikasi langsung dengan aplikasi SIMRS.dev, sehingga SIMRS.dev dapat digunakan secara independen tanpa aplikasi bridging ini. Aplikasi ini berinteraksi langsung dengan database yang digunakan oleh SIMRS.dev, namun tidak melakukan perubahan data apapun yang terdapat pada collection yang digunakan langsung oleh SIMRS.dev. Mengubah mayoritas logika pada SIMRS.dev dapat menyebabkan aplikasi ini tidak sesuai, maka pada masa pengembangan harap pertimbangkan logika keduanya.
+Aplikasi ini tidak berkomunikasi langsung dengan aplikasi SIMRSBERES, sehingga SIMRSBERES dapat digunakan secara independen tanpa aplikasi bridging ini. Aplikasi ini berinteraksi langsung dengan database yang digunakan oleh SIMRSBERES, namun tidak melakukan perubahan data apapun yang terdapat pada collection yang digunakan langsung oleh SIMRSBERES. Mengubah mayoritas logika pada SIMRSBERES dapat menyebabkan aplikasi ini tidak sesuai, maka pada masa pengembangan harap pertimbangkan logika keduanya.
 
-Susunan bed yang digunakan oleh aplikasi bridging ini mengikuti susunan bed yang ada pada SIMRS.dev. Maka bila melakukan perubahan susunan bed, harap salin secara utuh susunan bed tersebut ke `kamar.js` variabel `beds` untuk menggantikan susunan bed yang sudah ada. Di dalam file `kamar.js` sudah tersedia fungsi untuk update otomatis ketersediaan bed ke server bpjs setiap 3 jam sekali, juga disediakan interface update manual.
+Susunan bed yang digunakan oleh aplikasi bridging ini mengikuti susunan bed yang ada pada SIMRSBERES. Maka bila melakukan perubahan susunan bed, harap salin secara utuh susunan bed tersebut ke `kamar.js` variabel `beds` untuk menggantikan susunan bed yang sudah ada. Di dalam file `kamar.js` sudah tersedia fungsi untuk update otomatis ketersediaan bed ke server bpjs setiap 3 jam sekali, juga disediakan interface update manual.
 
-Lakukan penyesuaian tarif tindakan di `tindakan.js` sesuai dengan tarif rumah sakit sendiri. Pastikan gunakan array yang sama dengan yg dipakai di SIMRS.dev-nya.
+Lakukan penyesuaian tarif tindakan di `tindakan.js` sesuai dengan tarif rumah sakit sendiri. Pastikan gunakan array yang sama dengan yg dipakai di SIMRSBERES-nya.
 
 ### 5.6.2. Cara Instalasi
 ```
